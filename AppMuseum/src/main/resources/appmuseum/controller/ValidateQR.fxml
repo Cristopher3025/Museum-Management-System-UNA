@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="689.0" prefWidth="1012.0" stylesheets="@../styles/Styles.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="appmuseum.controller.ValidateQRController">
+   <children>
+      <ImageView fx:id="img_qrPreview" fitHeight="199.0" fitWidth="295.0" layoutX="202.0" layoutY="78.0" pickOnBounds="true" preserveRatio="true" />
+      <JFXButton layoutX="201.0" layoutY="311.0" onAction="#loadQR" text="CARGAR CODIGO" />
+      <JFXButton layoutX="390.0" layoutY="311.0" onAction="#validateQR" text="VALIDAR" />
+      <TextArea fx:id="txt_decodedQR" layoutX="99.0" layoutY="370.0" prefHeight="164.0" prefWidth="500.0" />
+      <Label layoutX="202.0" layoutY="24.0" prefHeight="43.0" prefWidth="295.0" text="VALIDAR ENTRADA">
+         <font>
+            <Font name="Arial Bold" size="29.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

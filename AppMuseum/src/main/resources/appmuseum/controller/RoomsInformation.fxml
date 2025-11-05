@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import io.github.palexdev.materialfx.controls.MFXTextField?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="tf_searchMuseum" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="717.0" prefWidth="1221.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="appmuseum.controller.RoomsInformationController">
+   <children>
+      <TableView fx:id="tv_roomInformation" layoutY="169.0" prefHeight="548.0" prefWidth="889.0" stylesheets="@../styles/TableViewStyle.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="169.0">
+        <columns>
+          <TableColumn fx:id="tv_nameRoomColumn" prefWidth="352.0" text="NOMBRE  DE LA SALA" />
+            <TableColumn fx:id="tv_descriptionRoomColumn" prefWidth="307.0" text="DESCRIPCION" />
+            <TableColumn fx:id="tv_museumNameColumn" minWidth="0.0" prefWidth="312.0" text="MUSEO" />
+            <TableColumn fx:id="tv_actionsButtons" prefWidth="240.0" text="ACCIONES" />
+        </columns>
+      </TableView>
+      <Label layoutX="33.0" layoutY="24.0" prefHeight="43.0" prefWidth="342.0" text="INFORMACION SALAS">
+         <font>
+            <Font name="Arial Bold" size="29.0" />
+         </font>
+      </Label>
+      <MFXTextField fx:id="tf_searchNameRoom" layoutX="81.0" layoutY="105.0" promptText="Búsqueda por nombre" style="-fx-background-color: BEIGE;" />
+      <JFXButton fx:id="btn_addNewRoom" layoutX="540.0" layoutY="105.0" onAction="#addNewRoom" style="-fx-background-color: BEIGE;" text="AGREGAR NUEVO" underline="true" />
+      <JFXButton fx:id="btn_updateRoomInformation" layoutX="683.0" layoutY="105.0" onAction="#updateData" style="-fx-background-color: BEIGE;" text="ACTUALIZAR" underline="true" />
+   </children>
+</AnchorPane>

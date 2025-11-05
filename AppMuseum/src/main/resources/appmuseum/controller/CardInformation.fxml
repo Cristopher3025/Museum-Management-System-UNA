@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import io.github.palexdev.materialfx.controls.MFXTextField?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="tf_searchMuseum" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="717.0" prefWidth="1270.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="appmuseum.controller.CardInformationController">
+   <children>
+      <TableView fx:id="tv_cardInformation" layoutY="172.0" prefHeight="548.0" prefWidth="889.0" stylesheets="@../styles/TableViewStyle.css" AnchorPane.bottomAnchor="-3.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="172.0">
+        <columns>
+          <TableColumn fx:id="tv_cardNameColumn" prefWidth="409.0" text="NOMBRE DE LA TARJETA" />
+            <TableColumn fx:id="tv_cardTypeColumn" prefWidth="320.0" text="TIPO" />
+            <TableColumn fx:id="tv_comisionColumn" prefWidth="195.0" text="COMISION" />
+            <TableColumn fx:id="tv_actionsButtons" prefWidth="333.0" text="ACCIONES" />
+        </columns>
+      </TableView>
+      <Label layoutX="58.0" layoutY="14.0" prefHeight="43.0" prefWidth="774.0" text="INFORMACION TARJETAS BANCARIAS Y COMISIONES">
+         <font>
+            <Font name="Arial Bold" size="29.0" />
+         </font>
+      </Label>
+      <MFXTextField fx:id="tf_searchCard" layoutX="81.0" layoutY="105.0" promptText="Búsqueda por tarjeta" style="-fx-background-color: BEIGE;" />
+      <JFXButton fx:id="btn_addNewCard" layoutX="540.0" layoutY="105.0" onAction="#addNewCard" style="-fx-background-color: BEIGE;" text="AGREGAR NUEVO" underline="true" />
+      <JFXButton fx:id="btn_updateCardInformation" layoutX="678.0" layoutY="105.0" onAction="#updateCardInformation" style="-fx-background-color: BEIGE;" text="ACTUALIZAR" underline="true" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane id="AnchorPane" prefHeight="296.0" prefWidth="316.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/23.0.1" fx:controller="appmuseum.controller.QRController">
+   <children>
+      <ImageView fx:id="iv_qr" fitHeight="150.0" fitWidth="200.0" layoutX="52.0" layoutY="44.0" pickOnBounds="true" preserveRatio="true" />
+      <JFXButton layoutX="117.0" layoutY="225.0" onAction="#saveQR" text="GUARDAR" />
+   </children>
+</AnchorPane>

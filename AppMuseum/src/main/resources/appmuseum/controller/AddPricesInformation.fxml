@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXTextField?>
+<?import io.github.palexdev.materialfx.controls.MFXComboBox?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane id="AnchorPane" prefHeight="659.0" prefWidth="372.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/23.0.1" fx:controller="appmuseum.controller.AddPricesInformationController">
+   <children>
+      <MFXComboBox fx:id="cb_daysPrices" layoutX="56.0" layoutY="205.0" promptText="DIAS" />
+      <MFXComboBox fx:id="cb_roomPrice" layoutX="228.0" layoutY="205.0" promptText="SALA" />
+      <JFXTextField fx:id="tf_priceMondaySaturday" layoutX="112.0" layoutY="375.0" promptText="PRECIO" />
+      <JFXButton layoutX="144.0" layoutY="474.0" onAction="#savePricesInformation" text="GUARDAR" />
+   </children>
+</AnchorPane>

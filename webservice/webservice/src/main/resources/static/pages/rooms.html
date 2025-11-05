@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Salas Registradas</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js" defer></script>
+</head>
+<body class="rooms-bg">
+  <div class="topbar">
+    <button onclick="location.href='../index.html'">🏠 Inicio</button>
+    <h1>Salas Registradas</h1>
+  </div>
+
+  <div class="content" id="roomsContainer">
+    <p>Cargando salas...</p>
+  </div>
+
+  <script>
+    fetch("/api/rooms")
+      .then(response => {
+        if (!response.ok) throw new Error("Error al obtener salas");
+        return response.json();
+      })
+      .then(rooms => {
+        const container = document.getElementById("roomsContainer");
+        if (!rooms.length) {
+          container.innerHTML = "<p>No hay salas registradas.</p>";
+          return;
+        }
+        container.innerHTML = rooms.map(r => `
+          <div class="card">
+            <strong>${r.roomname}</strong><br>
+            <small>Capacidad: ${r.roomcapacity || 'N/A'}</small><br>
+            <small>Precio: ₡${r.roomprice || 0}</small>
+          </div>
+        `).join('');
+      })
+      .catch(err => {
+        document.getElementById("roomsContainer").innerHTML = "<p>Error al cargar salas.</p>";
+        console.error(err);
+      });
+  </script>
+</body>
+</html>
+

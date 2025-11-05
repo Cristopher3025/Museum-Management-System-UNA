@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import io.github.palexdev.materialfx.controls.MFXButton?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="704.0" prefWidth="1207.0" stylesheets="@../styles/Style3.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="appmuseum.controller.RateRoomsController">
+   <children>
+      <ImageView fx:id="iv_qrTicket" fitHeight="150.0" fitWidth="200.0" layoutX="47.0" layoutY="186.0" pickOnBounds="true" preserveRatio="true" />
+      <JFXButton layoutX="106.0" layoutY="398.0" onAction="#loadQR" text="CARGAR QR" />
+      <TextArea fx:id="ta_ticketInformation" editable="false" layoutX="323.0" layoutY="178.0" prefHeight="165.0" prefWidth="463.0" promptText="Informacion del ticket" />
+      <TextArea fx:id="ta_observationRoom" layoutX="323.0" layoutY="438.0" prefHeight="44.0" prefWidth="463.0" promptText="Observacion" />
+      <MFXButton layoutX="442.0" layoutY="521.0" onAction="#addReview" prefHeight="40.0" prefWidth="225.0" text="AÑADIR REVIEW" />
+      <Separator layoutX="279.0" orientation="VERTICAL" prefHeight="704.0" prefWidth="0.0" />
+      <GridPane layoutX="351.0" layoutY="368.0" prefHeight="36.0" prefWidth="408.0">
+          <columnConstraints>
+              <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+              <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+              <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+              <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+              <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          </columnConstraints>
+          <rowConstraints>
+              <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          </rowConstraints>
+          <children>
+              <MFXButton fx:id="star1" text="" />
+              <MFXButton fx:id="star2" text="" GridPane.columnIndex="1" />
+              <MFXButton fx:id="star3" text="" GridPane.columnIndex="2" />
+              <MFXButton fx:id="star4" text="" GridPane.columnIndex="3" />
+              <MFXButton fx:id="star5" text="" GridPane.columnIndex="4" />
+          </children>
+      </GridPane>
+      <Label layoutX="361.0" layoutY="39.0" prefHeight="43.0" prefWidth="388.0" text="VALORACION DE SALA">
+         <font>
+            <Font name="Arial Bold" size="29.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

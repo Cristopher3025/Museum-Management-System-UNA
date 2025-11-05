@@ -1,0 +1,132 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+/* Fondo general */
+.background {
+  background: url('https://upload.wikimedia.org/wikipedia/commons/1/1a/Museo_Nacional_de_Costa_Rica.jpg') no-repeat center center fixed;
+  background-size: cover;
+  height: 100vh;
+}
+
+.overlay {
+  background-color: rgba(255, 255, 255, 0.7);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.sidebar {
+  position: fixed;
+  top: 20%;
+  left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar button {
+  background-color: #ff9500;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sidebar button:hover {
+  background-color: #ffa733;
+  transform: scale(1.05);
+}
+
+/* Página de contenido */
+.topbar {
+  background-color: #ff9500;
+  padding: 10px 20px;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.topbar button {
+  background: white;
+  color: #ff9500;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 280px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Fondos de cada sección */
+.cards-bg {
+  background: url('https://upload.wikimedia.org/wikipedia/commons/6/6e/Credit_cards.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.museums-bg {
+  background: url('https://upload.wikimedia.org/wikipedia/commons/9/94/Museo_de_Arte_Costarricense.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.rooms-bg {
+  background: url('https://upload.wikimedia.org/wikipedia/commons/8/8f/Museo_del_Jade_Costa_Rica.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 10;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+  background-color: #fff;
+  margin: 15% auto;
+  padding: 20px;
+  border-radius: 12px;
+  width: 40%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+.close {
+  float: right;
+  font-size: 25px;
+  cursor: pointer;
+}

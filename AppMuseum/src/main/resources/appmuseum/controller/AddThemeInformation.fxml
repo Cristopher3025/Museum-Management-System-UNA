@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXComboBox?>
+<?import com.jfoenix.controls.JFXTextArea?>
+<?import com.jfoenix.controls.JFXTextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="659.0" prefWidth="372.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="appmuseum.controller.AddThemeInformationController">
+   <children>
+      <JFXTextField fx:id="tf_themeName" layoutX="112.0" layoutY="78.0" promptText="Nombre tematica" />
+      <JFXTextArea fx:id="ta_characteristicTheme" layoutX="64.0" layoutY="385.0" prefHeight="25.0" prefWidth="245.0" promptText="Caracteristica">
+         <font>
+            <Font name="System Italic" size="12.0" />
+         </font>
+      </JFXTextArea>
+      <JFXTextField fx:id="tf_themeEra" layoutX="112.0" layoutY="183.0" promptText="Epoca" />
+      <JFXButton layoutX="150.0" layoutY="486.0" onAction="#saveThemeInformation" text="Guardar" />
+      <JFXComboBox fx:id="cb_roomsName" layoutX="114.0" layoutY="297.0" prefHeight="25.0" prefWidth="135.0" promptText="Sala" />
+   </children>
+</AnchorPane>

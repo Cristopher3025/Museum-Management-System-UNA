@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import io.github.palexdev.materialfx.controls.MFXTextField?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="tf_searchMuseum" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="717.0" prefWidth="1195.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="appmuseum.controller.CollectionInformationController">
+   <children>
+      <TableView fx:id="tv_collectionInformation" layoutY="172.0" prefHeight="548.0" prefWidth="889.0" stylesheets="@../styles/TableViewStyle.css" AnchorPane.bottomAnchor="-3.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="172.0">
+        <columns>
+          <TableColumn fx:id="tv_nameCollectionColumn" prefWidth="281.0" text="NOMBRE " />
+            <TableColumn fx:id="tv_descriptionCollectionColumn" prefWidth="146.0" text="SIGLO" />
+            <TableColumn fx:id="tv_observationCollectionColumn" prefWidth="310.0" text="OBSERVACION" />
+            <TableColumn fx:id="tv_roomNameColumn" prefWidth="201.0" text="SALA" />
+            <TableColumn fx:id="tv_actionsButtons" prefWidth="250.0" text="ACCIONES" />
+        </columns>
+      </TableView>
+      <Label layoutX="33.0" layoutY="24.0" prefHeight="43.0" prefWidth="441.0" text="INFORMACION COLECCIONES">
+         <font>
+            <Font name="Arial Bold" size="29.0" />
+         </font>
+      </Label>
+      <MFXTextField fx:id="tf_searchNameCollection" layoutX="81.0" layoutY="105.0" promptText="Búsqueda por nombre" style="-fx-background-color: BEIGE;" />
+      <JFXButton fx:id="btn_addNewCollection" layoutX="540.0" layoutY="105.0" onAction="#addNewCollection" style="-fx-background-color: BEIGE;" text="AGREGAR NUEVO" underline="true" />
+      <JFXButton fx:id="btn_updateCollectionInformation" layoutX="678.0" layoutY="105.0" style="-fx-background-color: BEIGE;" text="ACTUALIZAR" underline="true" />
+   </children>
+</AnchorPane>

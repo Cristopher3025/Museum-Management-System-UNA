@@ -1,0 +1,36 @@
+# =========================
+# Maven y compilación
+# =========================
+target/
+*.log
+
+# =========================
+# NetBeans
+# =========================
+nbproject/private/
+build/
+dist/
+nbbuild/
+nball/
+*.bak
+*.orig
+
+# =========================
+# IDEs (configuración de editores)
+# =========================
+.idea/
+.vscode/
+*.iml
+
+# =========================
+# Sistema operativo
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Archivos temporales
+# =========================
+*.tmp
+*.swp
+*.class

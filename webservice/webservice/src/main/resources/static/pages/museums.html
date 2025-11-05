@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Museos Registrados</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js" defer></script>
+</head>
+<body class="museums-bg">
+  <div class="topbar">
+    <button onclick="location.href='../index.html'">🏠 Inicio</button>
+    <h1>Museos Registrados</h1>
+  </div>
+
+  <div class="content" id="museumsContainer">
+    <p>Cargando museos...</p>
+  </div>
+
+  <script>
+    fetch("/api/museums")
+      .then(response => {
+        if (!response.ok) throw new Error("Error al obtener museos");
+        return response.json();
+      })
+      .then(museums => {
+        const container = document.getElementById("museumsContainer");
+        if (!museums.length) {
+          container.innerHTML = "<p>No hay museos registrados.</p>";
+          return;
+        }
+        container.innerHTML = museums.map(m => `
+          <div class="card">
+            <strong>${m.museumname}</strong><br>
+            <small>Ubicación: ${m.museumlocation || 'No especificada'}</small>
+          </div>
+        `).join('');
+      })
+      .catch(err => {
+        document.getElementById("museumsContainer").innerHTML = "<p>Error al cargar museos.</p>";
+        console.error(err);
+      });
+  </script>
+</body>
+</html>
+

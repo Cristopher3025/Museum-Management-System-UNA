@@ -1,0 +1,76 @@
+
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: rgba(0, 0, 0, 0.1);
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 5;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 4, 0.1, 0, 2);
+}
+
+
+.table-view .column-header-background {
+    -fx-background-color: linear-gradient(to bottom, #ffb366, #ffb366);
+    -fx-border-radius: 10 10 0 0;
+    -fx-background-radius: 10 10 0 0;
+}
+
+
+.table-view .column-header, .table-view .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-alignment: CENTER;
+    -fx-text-alignment: center;
+    -fx-background-color: transparent;
+}
+
+
+.table-view .table-row-cell {
+    -fx-border-color: transparent;
+    -fx-background-color: transparent;
+    -fx-text-fill: #222;
+    -fx-cell-size: 40px;
+}
+
+
+.table-view .table-row-cell:filled:hover {
+    -fx-background-color: #FDECEC;
+}
+
+
+.table-row-cell:filled:selected,
+.table-row-cell:focused:selected {
+    -fx-background-color: #FAD4D4;
+    -fx-text-fill: #222;
+    -fx-border-color: transparent;
+    -fx-effect: none;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.table-row-cell:filled:selected .text,
+.table-row-cell:focused:selected .text {
+    -fx-fill: #222;
+}
+
+
+.table-view .table-cell {
+    -fx-border-color: transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-border-color: #E0E0E0;
+    -fx-background-insets: 0;
+    -fx-padding: 8 12;
+    -fx-font-size: 13px;
+    -fx-text-fill: #222;
+    -fx-alignment: CENTER;
+}
+
+
+.table-cell:focused {
+    -fx-border-color: transparent;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    -fx-effect: none;
+}

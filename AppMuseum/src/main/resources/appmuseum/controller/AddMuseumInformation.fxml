@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXTextArea?>
+<?import io.github.palexdev.materialfx.controls.MFXTextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane id="AnchorPane" prefHeight="659.0" prefWidth="372.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="appmuseum.controller.AddMuseumInformationController">
+   <children>
+      <MFXTextField fx:id="tf_museumName" layoutX="119.0" layoutY="64.0" promptText="Nombre museo" />
+      <MFXTextField fx:id="tf_museumTypw" layoutX="119.0" layoutY="133.0" promptText="Tipo mueo" />
+      <MFXTextField fx:id="tf_museumUbication" layoutX="119.0" layoutY="205.0" promptText="Ubicacion" />
+      <MFXTextField fx:id="tf_directorName" layoutX="119.0" layoutY="357.0" promptText="Nombre director" />
+      <JFXTextArea fx:id="ta_webSite" layoutX="57.0" layoutY="434.0" prefHeight="25.0" prefWidth="260.0" promptText="SitioWeb" />
+      <JFXButton layoutX="151.0" layoutY="534.0" onAction="#saveMuseumInformation" text="GUARDAR" />
+      
+   </children>
+</AnchorPane>

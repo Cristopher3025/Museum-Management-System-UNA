@@ -1,0 +1,71 @@
+/* Estilo general del Accordion */
+.accordion {
+    -fx-spacing: 20; /* espacio entre TitledPanes */
+    -fx-padding: 20;
+    -fx-background-color: transparent;
+}
+
+/* Cada TitledPane como tarjeta flotante */
+.accordion > .titled-pane {
+    -fx-background-color: white;
+    -fx-background-radius: 15;
+    -fx-border-radius: 15;
+    -fx-border-color: #cccccc;
+    -fx-border-width: 1.2;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 8, 0.3, 0, 4);
+    -fx-padding: 0;
+    
+   
+    -fx-translate-y: 10px; /* separa cada uno verticalmente */
+
+    /* 👇 Alternativa más precisa (usa VBox si puedes) */
+    /* VBox.setMargin(titledPane, new Insets(10)); en código Java */
+}
+
+/* Encabezado estilo botón moderno */
+.titled-pane > .title {
+    -fx-background-color: linear-gradient(to right, #ffe6e1, #ffe6e1);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+    -fx-padding: 14px 18px;
+    -fx-background-radius: 15;
+    -fx-cursor: hand;
+    -fx-alignment: CENTER_LEFT;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 3, 0.2, 0, 2);
+    -fx-transition: all 0.3s ease-in-out;
+}
+
+/* Hover elegante */
+.titled-pane > .title:hover {
+    -fx-background-color: linear-gradient(to right, #3949ab, #283593);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+/* Icono de flecha del título */
+.titled-pane > .title > .arrow-button .arrow {
+    -fx-background-color: white;
+}
+
+/* Contenido del pane */
+.titled-pane > .content {
+    -fx-background-color: #f9f9f9;
+    -fx-background-radius: 0 0 15 15;
+    -fx-padding: 18;
+    -fx-font-size: 14px;
+    -fx-text-fill: #333;
+    -fx-effect: innershadow(gaussian, rgba(0,0,0,0.05), 3, 0.2, 0, 2);
+    -fx-transition: all 0.3s ease-in-out;
+}
+
+/* Transición visual (suave al abrir/cerrar) */
+.titled-pane:expanded > .content {
+    -fx-opacity: 1;
+    -fx-max-height: 800;
+}
+
+.titled-pane > .content {
+    -fx-opacity: 0;
+    -fx-max-height: 0;
+}

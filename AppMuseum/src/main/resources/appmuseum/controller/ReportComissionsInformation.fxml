@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXComboBox?>
+<?import io.github.palexdev.materialfx.controls.MFXDatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="686.0" prefWidth="1094.0" stylesheets="@../styles/Style2.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="appmuseum.controller.ReportComissionsInformationController">
+   <children>
+      <MFXDatePicker fx:id="dp_dateStart" layoutX="144.0" layoutY="205.0" lineColor="#000000b2" pickerColor="BLACK" />
+      <MFXDatePicker fx:id="dp_dateEnd" layoutX="429.0" layoutY="203.0" lineColor="#000000b2" pickerColor="BLACK" />
+      <Label layoutX="22.0" layoutY="217.0" text="FECHA DE INICIO:" />
+      <Label layoutX="324.0" layoutY="215.0" text="FECHA DE FIN:" />
+      <JFXButton fx:id="btn_generateReport" layoutX="190.0" layoutY="576.0" onAction="#generateReport" prefHeight="41.0" prefWidth="174.0" text="GENERAR REPORTE" />
+      <JFXButton fx:id="btn_saveReportAndPrint" layoutX="410.0" layoutY="576.0" onAction="#saveReportAndPrint" prefHeight="41.0" prefWidth="222.0" text="GUARDAR/IMPRIMIR" />
+      <JFXComboBox fx:id="cb_cards" layoutX="604.0" layoutY="201.0" promptText="Seleccionar una tarjeta" />
+      <Label fx:id="lbl_cardSelected" layoutX="67.0" layoutY="347.0" prefHeight="58.0" prefWidth="1005.0">
+         <font>
+            <Font size="40.0" />
+         </font>
+      </Label>
+      <Label fx:id="lbl_commissionTotal" layoutX="67.0" layoutY="405.0" prefHeight="58.0" prefWidth="1005.0" stylesheets="@../styles/Style2.css">
+         <font>
+            <Font size="40.0" />
+         </font>
+      </Label>
+      <Label layoutX="209.0" layoutY="62.0" prefHeight="43.0" prefWidth="452.0" text="REPORTES DE COMISIONES">
+         <font>
+            <Font name="Arial Bold" size="29.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

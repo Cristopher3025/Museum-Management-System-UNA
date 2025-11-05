@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXComboBox?>
+<?import com.jfoenix.controls.JFXTextField?>
+<?import io.github.palexdev.materialfx.controls.MFXDatePicker?>
+<?import java.net.URL?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="638.0" prefWidth="1232.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="appmuseum.controller.SaleTicketsController">
+   <children>
+      <Label layoutX="103.0" layoutY="23.0" prefHeight="43.0" prefWidth="388.0" text="INFORMACION DE VENTA">
+         <font>
+            <Font name="Arial Bold" size="29.0" />
+         </font>
+      </Label>
+      <JFXTextField fx:id="tf_customerName" layoutX="1022.0" layoutY="94.0" promptText="Nombre cliente" />
+      <JFXComboBox fx:id="cb_cardAvailable" layoutX="1022.0" layoutY="397.0" prefHeight="25.0" prefWidth="135.0" promptText="Tarjeta" />
+      <JFXComboBox fx:id="cb_museumAvailable" layoutX="1022.0" layoutY="169.0" prefHeight="25.0" prefWidth="135.0" promptText="Museo" />
+      <TableView fx:id="tv_saleInformation" layoutX="7.0" layoutY="94.0" prefHeight="174.0" prefWidth="705.0">
+        <columns>
+          <TableColumn fx:id="tv_museumColumn" prefWidth="91.0" text="MUSEO" />
+          <TableColumn fx:id="tv_daysColumn" prefWidth="147.0" text="DIA(S) A VISITAR" />
+            <TableColumn fx:id="tv_dateColumn" prefWidth="101.0" text="FECHA" />
+            <TableColumn fx:id="tv_roomColumn" prefWidth="148.0" text="SALA" />
+            <TableColumn fx:id="tv_cardColumn" prefWidth="111.0" text="TARJETA" />
+            <TableColumn fx:id="tv_priceColumn" prefWidth="106.0" text="PRECIO" />
+        </columns>
+      </TableView>
+      <AnchorPane layoutX="7.0" layoutY="295.0" prefHeight="270.0" prefWidth="705.0" styleClass="anchor-pane" stylesheets="@../styles/StyleSaleTicket.css">
+         <children>
+            <Label fx:id="lbl_paymentTotal" layoutX="17.0" layoutY="160.0" prefHeight="17.0" prefWidth="395.0" text="TOTAL A PAGAR:">
+               <font>
+                  <Font name="Arial Bold" size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="14.0" layoutY="29.0">
+               <font>
+                  <Font name="Arial" size="15.0" />
+               </font>
+            </Label>
+            <Label fx:id="lbl_subTotal" layoutX="17.0" layoutY="127.0" prefHeight="17.0" prefWidth="395.0" text="SUBTOTAL:">
+               <font>
+                  <Font name="Arial Bold" size="16.0" />
+               </font>
+            </Label>
+            <JFXButton layoutX="276.0" layoutY="207.0" onAction="#saleTicket" text="VENDER" />
+            <Label fx:id="lbl_iva" layoutX="17.0" layoutY="94.0" prefHeight="17.0" prefWidth="321.0" text="IVA 13%:">
+               <font>
+                  <Font name="Arial Bold" size="16.0" />
+               </font>
+            </Label>
+            <Label fx:id="lbl_comition" layoutX="17.0" layoutY="65.0" prefHeight="17.0" prefWidth="306.0" text="COMISIÓN:">
+               <font>
+                  <Font name="Arial Bold" size="16.0" />
+               </font>
+            </Label>
+            <Label fx:id="lbl_client" layoutX="17.0" layoutY="29.0" prefHeight="17.0" prefWidth="533.0" text="CLIENTE: ">
+               <font>
+                  <Font name="Arial Bold" size="16.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <JFXComboBox fx:id="cb_roomAvailable" layoutX="1022.0" layoutY="319.0" prefHeight="25.0" prefWidth="135.0" promptText="Sala" />
+      <Separator layoutX="725.0" layoutY="1.0" orientation="VERTICAL" prefHeight="626.0" prefWidth="6.0" />
+      <TableView fx:id="tv_daysAvailable" layoutX="763.0" layoutY="94.0" prefHeight="328.0" prefWidth="230.0">
+        <columns>
+          <TableColumn fx:id="tv_daysToVisitColumn" prefWidth="128.0" text="DIAS A VISITAR" />
+          <TableColumn fx:id="tv_buttonsAction" prefWidth="100.0" />
+        </columns>
+      </TableView>
+      <JFXButton layoutX="958.0" layoutY="474.0" onAction="#addSale" text="AGREGAR VENTA" />
+      <Label layoutX="958.0" layoutY="14.0" prefHeight="43.0" prefWidth="109.0" text="VENTA">
+         <font>
+            <Font name="Arial Bold" size="29.0" />
+         </font>
+      </Label>
+      <MFXDatePicker fx:id="dp_dasteSelected" layoutX="1022.0" layoutY="248.0" lineColor="#ed6800b2" maxHeight="-Infinity" maxWidth="-Infinity" pickerColor="#ed8c00" prefHeight="20.0" prefWidth="135.0" />
+   </children>
+   <stylesheets>
+      <URL value="@../styles/StyleSaleTicket.css" />
+      <URL value="@../styles/TableViewStyle.css" />
+   </stylesheets>
+</AnchorPane>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXTextArea?>
+<?import io.github.palexdev.materialfx.controls.MFXComboBox?>
+<?import io.github.palexdev.materialfx.controls.MFXTextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane id="AnchorPane" prefHeight="659.0" prefWidth="372.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="appmuseum.controller.AddCollectionInformationController">
+   <children>
+      <JFXButton fx:id="btn_saveData" layoutX="151.0" layoutY="548.0" onAction="#saveCollectionInformation" text="GUARDAR" />
+      <MFXTextField fx:id="tf_nameCollection" layoutX="119.0" layoutY="138.0" promptText="Nombre de la coleccion" />
+      <JFXTextArea fx:id="ta_collectionObservation" layoutX="59.0" layoutY="442.0" prefHeight="25.0" prefWidth="255.0" promptText="Observación" />
+      <MFXComboBox fx:id="cb_nameRoom" layoutX="120.0" layoutY="330.0" prefHeight="23.0" prefWidth="135.0" promptText="Sala" />
+      <MFXTextField fx:id="tf_centuryCollection" layoutX="119.0" layoutY="227.0" promptText="Siglo" />
+   </children>
+</AnchorPane>

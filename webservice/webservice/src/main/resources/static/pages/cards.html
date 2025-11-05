@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tarjetas Registradas</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js" defer></script>
+</head>
+<body class="cards-bg">
+  <div class="topbar">
+    <button onclick="location.href='../index.html'">🏠 Inicio</button>
+    <h1>Tarjetas Registradas</h1>
+  </div>
+
+  <div class="content" id="cardsContainer">
+    <p>Cargando tarjetas...</p>
+  </div>
+
+  <script>
+    fetch("/api/cards")
+      .then(response => {
+        if (!response.ok) throw new Error("Error al obtener tarjetas");
+        return response.json();
+      })
+      .then(cards => {
+        const container = document.getElementById("cardsContainer");
+        if (!cards.length) {
+          container.innerHTML = "<p>No hay tarjetas registradas.</p>";
+          return;
+        }
+        container.innerHTML = cards.map(card => `
+          <div class="card">
+            <strong>${card.cardname}</strong><br>
+            <small>Tipo: ${card.cardtype}</small><br>
+            <small>Comisión: ${card.cardcomision}%</small>
+          </div>
+        `).join('');
+      })
+      .catch(err => {
+        document.getElementById("cardsContainer").innerHTML = "<p>Error al cargar tarjetas.</p>";
+        console.error(err);
+      });
+  </script>
+</body>
+</html>
+
+
